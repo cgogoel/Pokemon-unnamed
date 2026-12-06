@@ -92,7 +92,8 @@ that grow in length. Act 3 retells Kanto events (Red, Blue, Oak, Giovanni, Silph
 - Time skip: the player is a lead researcher at Silph Co., on secret early Master Ball research. Full story and its
   mapping onto FireRed: `docs/hack/act3_story.md`.
 - Insider-threat plot: Team Rocket is buying the loyalty of Silph employees. The player exposes them through a quest
-  chain, helped by KAI (his Act 2 friend, now a colleague), who turns out to be the mole.
+  chain (three employees, then the Silph Scope employee), helped by KAI (his Act 2 friend, now a colleague), who
+  turns out to be the mole: the Rockets hold his dad's Game Corner debt.
 - Act 3 ends where FireRed passes through Silph: the player is the 7F worker who gives Red the Lapras. Saffron's
   lockdown is around Red's first day; the siege lasts Red's journey to Celadon.
 - **Climax:** the player fails to hold Silph: he loses to Giovanni at the 7F warp (KAI switches to his side), keeps

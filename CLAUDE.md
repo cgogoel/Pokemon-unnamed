@@ -89,16 +89,19 @@ that grow in length. Act 3 retells Kanto events (Red, Blue, Oak, Giovanni, Silph
 - **Act ends** with a final research project: catch a Pokémon that's two of Fire, Water and Grass.
 
 ### Act 3 — Workforce (large)
-- Time skip: the player is a lead researcher at Silph Co.
-- Insider-threat plot: an employee is leaking information to Team Rocket. The player investigates
-  at work and out in the region, which pushes exploration of the region.
-- Familiar characters seen from a new angle: Red, Blue, Professor Oak, Giovanni and others.
-- **Climax:** Team Rocket invades Silph. The player defends a key Pokémon, a **Lapras that has mastered the
-  ultimate move**, and hands it to Red, who uses it to defeat Giovanni.
-  It's the young Lapras the player saved on Vermilion's docks in Act 2 (`FLAG_ACT2_GOT_LAPRAS`), now in Silph's lab.
+- Time skip: the player is a lead researcher at Silph Co., on secret early Master Ball research. Full story and its
+  mapping onto FireRed: `docs/hack/act3_story.md`.
+- Insider-threat plot: Team Rocket is buying the loyalty of Silph employees. The player exposes them through a quest
+  chain, helped by KAI (his Act 2 friend, now a colleague), who turns out to be the mole.
+- Act 3 ends where FireRed passes through Silph: the player is the 7F worker who gives Red the Lapras. Saffron's
+  lockdown is around Red's first day; the siege lasts Red's journey to Celadon.
+- **Climax:** the player fails to hold Silph: he loses to Giovanni at the 7F warp (KAI switches to his side), keeps
+  only his **Lapras** (which has mastered the ultimate move), watches Red beat Blue and hands Red the Lapras. It's the young Lapras the player saved on
+  Vermilion's docks in Act 2 (`FLAG_ACT2_GOT_LAPRAS`). Then he rescues KAI from a Saffron safe house as the Rockets
+  retreat, and ends at the ranger station with Mew.
 
 ### Open decisions
-- Names: player, hometown, university, the professor, the mole.
+- Names: player, hometown, university, the professor.
 - Difficulty goals; which Pokémon generations appear.
 
 ### Technical notes (custom systems the design needs)

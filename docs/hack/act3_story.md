@@ -45,11 +45,13 @@ employees**. KAI helps throughout: each time, he has the piece of information th
 (He knows because he's one of them. He gives up the others to win the player's trust, to get to the Master Ball.)
 
 **Three employees, three quests.** The player investigates three employees, one quest each, and exposes each one.
-They're fired, and come back with the Rockets in the siege (see the ratio below).
+They're fired, and come back with the Rockets in the siege (see the ratio below). For now: **JOSE** (3F), **RODNEY**
+(4F) and **PARKER** (8F, beside one of the two loyal scientists).
 
 ### 4. The Silph Scope employee
 
-The fourth quest is a fourth employee, the one who has the **Silph Scope** in their keeping. The player closes in,
+The fourth quest is a fourth employee, the one who has the **Silph Scope** in their keeping: for now **JOSHUA**, on
+the player's own floor (7F), a desk away from the lab. The player closes in,
 but too late: the quest ends with the employee gone and the Scope with them. It ends up in the Rocket Hideout under
 the Celadon Game Corner, where Red finds it. Then the lockdown and the finale.
 
@@ -183,7 +185,8 @@ with the player's family since the Act 2 finale).
 - **KAI's dads after the betrayal.** Act 3 has one stage for the friends' families (`FRIEND_HOMES_LATER`). Once
   Act 3's story has its own stages, the dads need lines for after the betrayal and after the rescue (the debt gone
   with the Rockets).
-- **The three employees and the Scope employee**: who they are (which of the 10 Scientists), and each one's quest.
+- **Each of the four quests**: what it is. (The four are assigned for now: JOSE, RODNEY, PARKER, then JOSHUA with
+  the Scope. They're FireRed's Scientists on those floors, so swapping one is easy.)
 
 ## Decisions
 

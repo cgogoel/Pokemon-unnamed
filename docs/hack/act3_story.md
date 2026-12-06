@@ -26,6 +26,12 @@ The player works in Silph's lab on 7F, on early, secret research into the **Mast
 Celadon University (Act 2's Fire friend), works at Silph too: a colleague and his best friend. The young Lapras from
 Vermilion's docks (`FLAG_ACT2_GOT_LAPRAS`) is with the player in the lab.
 
+**Why KAI turned:** his loud dad gambles at the Celadon Game Corner, Team Rocket's front, and owes it more than the
+family can pay. The Rockets hold the debt and threaten his dad; KAI works for them to keep him safe. The player
+doesn't learn this until the betrayal, but KAI's dads hint at it all through Act 3 (`FriendHomes_Text_KaiDadLater`:
+the loud one brags about his "system" at the Game Corner; `FriendHomes_Text_KaiPapaLater`: the quiet one says KAI
+sounds tired, and men in black came asking for his dad).
+
 ### 2. Oddities
 
 Research documents have been accessed when they shouldn't have been. Things in the lab are left in a different order,
@@ -34,15 +40,29 @@ in different places. Some colleagues show signs of sudden wealth.
 ### 3. The investigation (a quest chain)
 
 The player gets suspicious and asks around. It becomes clear that **Team Rocket is quietly buying the loyalty of Silph
-employees**. Through a series of quests the player exposes the employees who have turned, one per quest. KAI helps
-throughout: each time, he has the piece of information that exposes the next one.
+employees**. KAI helps throughout: each time, he has the piece of information that exposes the next one.
 
 (He knows because he's one of them. He gives up the others to win the player's trust, to get to the Master Ball.)
 
-### 4. The Silph Scope disappears
+**Three employees, three quests.** The player investigates three employees, one quest each, and exposes each one.
+They're fired, and come back with the Rockets in the siege (see the ratio below).
 
-The quest chain ends with the **Silph Scope** gone. It ends up in the Rocket Hideout under the Celadon Game Corner,
-where Red finds it.
+### 4. The Silph Scope employee
+
+The fourth quest is a fourth employee, the one who has the **Silph Scope** in their keeping. The player closes in,
+but too late: the quest ends with the employee gone and the Scope with them. It ends up in the Rocket Hideout under
+the Celadon Game Corner, where Red finds it. Then the lockdown and the finale.
+
+### The ratio: who turns, who stays loyal
+
+FireRed's Silph Co. has **10 Scientists who battle Red** (Connor and Jerry on 2F, Jose 3F, Rodney 4F, Beau 5F,
+Taylor 6F, Joshua 7F, Parker 8F, Ed 9F, Travis 10F) and **2 who don't** (one on 5F, one on 8F). Every other employee
+(the workers, the receptionist, the president's secretary) is on Silph's side. Act 3 keeps that:
+
+- **10 scientists turn**: the 4 the player exposed (back with the Rockets) and 6 nobody caught, who turn on the player
+  in the siege. These are FireRed's 10 Scientist trainers, so Red fights the same people.
+- **2 scientists stay loyal**: the 5F and 8F ones, who stand with the player.
+- **Everyone else stays loyal**.
 
 ### 5. Saffron locks down
 
@@ -101,10 +121,11 @@ gives Red the **Lapras**. Red takes the warp up to 11F.
 
 ### 10. The rescue
 
-The player goes after KAI: the Rockets took him to a **safe house in Saffron**. The player's Pokémon are worn out (the
+The player goes after KAI: the Rockets took him to a **safe house in Saffron**. It's run by **PROTON**, a Rocket
+executive, never at Giovanni's side (he's busy on 11F): the one who holds KAI's dad's Game Corner debt. The player's Pokémon are worn out (the
 Lapras is with Red), and Saffron's Pokémon Center is still blocked, so he can't battle: he has to sneak in and free KAI.
 
-He reaches KAI, and both are caught. A **Rocket executive** confronts them, but a grunt rushes in: Giovanni has lost,
+He reaches KAI, and both are caught. PROTON confronts them, but a grunt rushes in: Giovanni has lost,
 and Team Rocket is pulling out. (This is Red winning on 11F, while the rescue goes on.) The Rockets leave.
 
 The player and KAI partly make up. KAI says he'll work to earn the player's trust back; the player says that will take
@@ -112,7 +133,7 @@ time.
 
 ### 11. The ending
 
-The police take KAI in for questioning. The player goes back to the **abandoned ranger station** to carry on his
+A police officer takes KAI in for questioning. The player goes back to the **abandoned ranger station** to carry on his
 research in private, keeping what he's made out of Team Rocket's hands. **Mew** is there, helping him (Mew has been
 with the player's family since the Act 2 finale).
 
@@ -120,8 +141,8 @@ with the player's family since the Act 2 finale).
 
 | Act 3 | Red at this point (FireRed) | What Red finds later because of it |
 |---|---|---|
-| 1-3. Silph independent, the oddities, the investigation | Hasn't left Pallet Town | — |
-| 4. The Silph Scope disappears | — | The Scope in the Game Corner hideout (Celadon, B4F, from Giovanni) |
+| 1-2. Silph independent, the oddities | Hasn't left Pallet Town | — |
+| 3-4. The three quests, then the Scope employee: the Scope disappears | — | The Scope in the Game Corner hideout (Celadon, B4F, from Giovanni) |
 | 5. Saffron locks down | Day 1: gets his starter. The Viridian Gym is locked (Giovanni is away) | The gatehouse guards turn him away all journey |
 | 6. The betrayal, the Rockets inside | Early journey | Rockets locking Silph's doors with Silph's own Card Keys and running its warp system |
 | 7. The siege of the upper floors | Viridian Forest, Pewter, Mt. Moon (Rocket fossil diggers), Cerulean (Nugget Bridge recruiter, the Dig burglary, Bill), Vermilion (S.S. Anne), Rock Tunnel, Lavender (the Tower: Marowak killed, Mr. Fuji taken) | — |
@@ -146,7 +167,6 @@ with the player's family since the Act 2 finale).
   Rockets retreat: e.g. a grunt at its door who turns away Silph staff but lets a kid with a Pokédex through.
 - **The Card Key on 5F** is where Red finds it.
 - **The Silph Scope** ends up in the Game Corner hideout.
-- **The Lapras** Red gets is Lv 25 in canon (see below).
 - **Blue** doesn't fight Giovanni.
 
 ## Technical notes
@@ -160,14 +180,16 @@ with the player's family since the Act 2 finale).
 
 ## Open items
 
-- **Why KAI turned.** The president says Rocket has ways to make people do things. KAI's family is in Celadon, across
-  town from the Game Corner: leverage on his dads, a debt, a threat? Not decided.
-- **KAI's dads in Act 3** (`FriendHomes_Text_KaiDadLater`, `FriendHomes_Text_KaiPapaLater`) still say KAI trains Fire
-  Pokémon full time. They need Act 3 lines that fit him working at Silph, and probably different lines before and
-  after the betrayal.
-- **The Lapras's level and the ultimate move.** Red's Lapras is Lv 25 in canon. Either it's the player's Lapras at its
-  real level, or capped. Decide with the ultimate move.
-- **How many employees turned**, and so how many quests in the investigation.
-- **The Rocket executive** at the safe house: a new character, or one of the executives from later games (Archer and
-  the others in HeartGold/SoulSilver).
-- **The police**: Officer Jenny, or plain police officers.
+- **KAI's dads after the betrayal.** Act 3 has one stage for the friends' families (`FRIEND_HOMES_LATER`). Once
+  Act 3's story has its own stages, the dads need lines for after the betrayal and after the rescue (the debt gone
+  with the Rockets).
+- **The three employees and the Scope employee**: who they are (which of the 10 Scientists), and each one's quest.
+
+## Decisions
+
+- **The Rocket executive is PROTON**, from HeartGold/SoulSilver: one of Giovanni's executives in this era, but never
+  shown with him. HeartGold/SoulSilver calls him the cruelest of the Rockets, which fits the man who holds a family's
+  debt over their son.
+- **No Officer Jenny.** She's from the anime and manga; the games never have her in Kanto. A plain police officer
+  (the game's policeman sprite, `OBJ_EVENT_GFX_POLICEMAN`) takes KAI in.
+- **The Lapras's level** doesn't follow FireRed's Lv 25: it's the player's Lapras as it is.

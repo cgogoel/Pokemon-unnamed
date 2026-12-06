@@ -256,11 +256,13 @@ FriendHomes_Text_KaiPapaSnacks:
 FriendHomes_Text_KaiDadLater:
 	.string "{PLAYER}! Look at you, all\n"
 	.string "grown up. SILPH CO., I hear!\p"
-	.string "KAI's still out training FIRE\n"
-	.string "POKéMON. Says he'll take on the\l"
-	.string "GYM on CINNABAR one day.\p"
-	.string "I've stopped telling him he's too\n"
-	.string "reckless. Mostly.$"
+	.string "And KAI right there with you!\n"
+	.string "Two big shots in SAFFRON!\p"
+	.string "Me? I've got a system at the\n"
+	.string "GAME CORNER. It's about to pay\l"
+	.string "off. Big.\p"
+	.string "…Don't tell KAI's papa I said\n"
+	.string "that, eh?$"
 
 @ KAI's papa: quiet, dry, the worrier
 
@@ -286,12 +288,14 @@ FriendHomes_Text_KaiPapaProject:
 	.string "He listens to you. Sometimes.$"
 
 FriendHomes_Text_KaiPapaLater:
-	.string "KAI writes longer letters now.\n"
-	.string "Three lines, sometimes four!\p"
-	.string "He trains FIRE POKéMON full time.\n"
-	.string "He's even learning patience.\p"
-	.string "Thank you for being his friend,\n"
-	.string "{PLAYER}. It shows.$"
+	.string "KAI calls every Sunday now. He\n"
+	.string "sounds tired.\p"
+	.string "His dad's out late at the GAME\n"
+	.string "CORNER again. Two men in black\l"
+	.string "came asking for him last week.\p"
+	.string "Polite. Too polite.\p"
+	.string "Look out for KAI, {PLAYER}.\n"
+	.string "He listens to you. Sometimes.$"
 
 FriendHomes_Text_KaiPhoto:
 	.string "A photo of a small KAI between\n"
